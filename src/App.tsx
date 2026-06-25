@@ -10,6 +10,7 @@ import Wizard from "./components/Wizard";
 import Prototypes from "./components/Prototypes";
 import SandboxedPreview from "./components/SandboxedPreview";
 import GitHubPush from "./components/GitHubPush";
+import ArchitectureVisualization from "./components/ArchitectureVisualization";
 import { motion } from "motion/react";
 import { Github } from "lucide-react";
 
@@ -745,6 +746,9 @@ export default function App() {
                   
                   {/* Left Main Stream */}
                   <div className="lg:col-span-8 space-y-6">
+
+                    {/* Architecture Visualization & Analytics */}
+                    <ArchitectureVisualization blueprint={blueprint} isFa={isFa} />
                     
                     {/* 1. Feature Specifications */}
                     <div className="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm space-y-4">
