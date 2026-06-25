@@ -1,0 +1,6 @@
+{
+  "name": "Software Studio | کارگاه نرم‌افزار",
+  "description": "An interactive bilingual workspace to design, architect, and prototype your software applications with real-time AI assistance, custom database blueprinting, roadmap generation, and live interactive prototypes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
